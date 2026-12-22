@@ -11,7 +11,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \Chapter{Schunck classes and formations}
 
-In principle, any group class can be created as generic (group) class,
+In principle, any group class can be created as a generic (group) class,
 followed by setting the required properties and attributes described in the
 preceding chapters. For certain standard kinds of group classes, there are additional
 functions available to accomplish this task, which are described in this and the
@@ -138,7 +138,7 @@ belongs to the boundary of <grpclass>. `Boundary' and/or `Basis' (see
 If bound, `ProjectorFunction' stores a function <func> supplied by the
 user as part of the definition of <grpclass>. <func> must be a function
 taking a group
-$G$ as the only argument, and returns a <grpclass>-projector of $G$.  Note that
+$G$ as the only argument, and returning a <grpclass>-projector of $G$.  Note that
 `Projector' (see "Projector"),
 rather than `ProjectorFunction', should be used by the user to compute
 <grpclass>-projectors.
@@ -231,7 +231,7 @@ Fitting formations and saturated Fitting formations; see
 
 The following example shows how to construct the saturated formations of all finite
 nilpotent groups and of all nilpotent-by-abelian groups whose order is not divisible by a
-prime congruent 3 mod 4, and whose $2$-chief factors are central. In the first case, we
+prime congruent to 3 mod 4, and whose $2$-chief factors are central. In the first case, we
 choose $f(p) = (1)$ for all primes $p$, so that the $f(p)$-residual of $G$ is generated
 by a generating set of $G$ (see "LocalDefinitionFunction" below). In the second example,
 we let $f(2) = 1$, if $p \equiv 3 \pmod 4$, we define $f(p) = {\cal A}$, the class of
@@ -333,7 +333,7 @@ formations.
 \>Residual(<grp>, <form>) O
 \>Residuum(<grp>. <form>) O
 
-return the <form>-residual (also called <form>-residuum) of the group <grp>.
+returns the <form>-residual (also called <form>-residuum) of the group <grp>.
 This is the smallest normal subgroup <res> of <grp> such that $<grp>/<res>$ belongs to <form>.
 Note that, unless <form> has an attribute `ResidualFunction', there are presently only methods
 available for finite soluble groups.
@@ -397,7 +397,7 @@ $G$-isomorphic with $<U>/<V>$ must belong to $\cal X$. If it returns
 `false', no such <act>-invariant subgroup~$N$ may belong to $\cal X$. 
 
 <test> is a function taking three arguments, <S>, <R>, and <data>, where
-data has been described above. <R> is a <act>-invariant subgroup of <grp> belonging to
+data has been described above. <R> is an <act>-invariant subgroup of <grp> belonging to
 $\cal X$, and $<R>/<S>$ is a chief factor of <grp>. The function must return
 true if <S> belongs to $\cal X$, and false otherwise. 
 
