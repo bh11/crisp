@@ -4,7 +4,7 @@
 
 The GAP package CRISP provides algorithms for computing subgroups of
 finite soluble groups related to a group class C. In particular, it
-allows to compute C-radicals and C-injectors for Fitting classes (and
+allows one to compute C-radicals and C-injectors for Fitting classes (and
 Fitting sets) C, C-residuals for formations C, and C-projectors for
 Schunck classes C. In order to carry out these computations, the group
 class C must be represented by an algorithm which can decide membership
